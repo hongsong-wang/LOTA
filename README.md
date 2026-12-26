@@ -1,6 +1,6 @@
 # [LOTA: Bit-Planes Guided AI-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_LOTA_Bit-Planes_Guided_AI-Generated_Image_Detection_ICCV_2025_paper.html),&nbsp;&nbsp;   [ICCV25_Published](https://openaccess.thecvf.com//content/ICCV2025/papers/Wang_LOTA_Bit-Planes_Guided_AI-Generated_Image_Detection_ICCV_2025_paper.pdf), &nbsp;&nbsp;[arXiv](https://arxiv.org/abs/2510.14230)
 
-[**ICCV 2025 | 东南大学等提出LOTA：火眼金睛新范式，从“噪声”中秒速揪出AI生成图，准确率达98.9%**](https://zhuanlan.zhihu.com/p/1962570940903823034) 
+[**ICCV 2025 | 东南大学等提出LOTA：从“噪声”中秒速揪出AI生成图**](https://zhuanlan.zhihu.com/p/1962570940903823034) 
 
 [**ICCV2025 | LOTA：从底层噪声中识别伪造真相**](https://mp.weixin.qq.com/s/hNGFlHDbaOftwVLVqWusPg)
 
